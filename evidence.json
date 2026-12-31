@@ -1,0 +1,14 @@
+{
+  "status": "VERIFIED_LOCALLY_DEPLOYMENT_BLOCKED",
+  "publicOrigin": "https://swaggconsultingllc.github.io",
+  "canonEntries": 81,
+  "readableBooks": 68,
+  "descriptionOnlyBooks": 13,
+  "sitemapUrls": 1517,
+  "exportedHtmlPages": 1530,
+  "freeAccess": true,
+  "price": 0,
+  "browserErrors": 0,
+  "canonicalAudit": "PASS",
+  "remainingDeploymentRequirement": "GitHub workflow write permission"
+}
