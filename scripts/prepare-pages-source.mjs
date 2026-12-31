@@ -4,14 +4,13 @@ import { join } from "node:path";
 const root = process.cwd();
 const publicOrigin = "https://swaggconsultingllc.github.io";
 const description =
-  "Explore the 81-book Ethiopian Orthodox Bible canon and read available public-domain English texts free online.";
+  "Read the 81-book Ethiopian Orthodox Bible canon online, including Henok (1 Enoch) and other public-domain English texts.";
 
 async function update(relativePath, transform) {
   const path = join(root, relativePath);
   const before = await readFile(path, "utf8");
   const after = transform(before);
-  if (after === before) throw new Error(`No static configuration applied to ${relativePath}`);
-  await writeFile(path, after);
+  if (after !== before) await writeFile(path, after);
 }
 
 await update("src/lib/canon-paths.ts", (source) => {
